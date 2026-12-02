@@ -1,0 +1,16 @@
+{
+  "modelo": "DistilBERT",
+  "cenario": "undersampling",
+  "n_treino": 24900,
+  "melhor_epoca": 1,
+  "texto": "title",
+  "accuracy": 0.9801401869158879,
+  "precision_w": 0.9801488479943103,
+  "recall_w": 0.9801401869158879,
+  "f1_w": 0.9801341022255851,
+  "f1_macro": 0.9799647044475541,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "max_len": 64
+}
