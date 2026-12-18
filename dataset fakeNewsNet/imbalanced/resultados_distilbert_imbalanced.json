@@ -1,0 +1,14 @@
+{
+  "modelo": "DistilBERT",
+  "cenario": "imbalanced",
+  "texto": "title",
+  "accuracy": 0.840948275862069,
+  "precision_w": 0.8412362434159337,
+  "recall_w": 0.840948275862069,
+  "f1_w": 0.8410906133702768,
+  "f1_macro": 0.7846775142839033,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "max_len": 64
+}
