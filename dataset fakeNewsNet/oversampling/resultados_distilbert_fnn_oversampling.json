@@ -1,0 +1,17 @@
+{
+  "modelo": "DistilBERT",
+  "base": "FakeNewsNet",
+  "cenario": "undersampling",
+  "texto": "title",
+  "n_treino": 23660,
+  "melhor_epoca": 2,
+  "accuracy": 0.823801805973605,
+  "precision_w": 0.8345198330917568,
+  "recall_w": 0.823801805973605,
+  "f1_w": 0.8277973814380326,
+  "f1_macro": 0.7770370233189431,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "max_len": 64
+}
