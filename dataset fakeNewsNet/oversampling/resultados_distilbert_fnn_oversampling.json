@@ -1,7 +1,7 @@
 {
   "modelo": "DistilBERT",
   "base": "FakeNewsNet",
-  "cenario": "undersampling",
+  "cenario": "oversampling",
   "texto": "title",
   "n_treino": 23660,
   "melhor_epoca": 2,
